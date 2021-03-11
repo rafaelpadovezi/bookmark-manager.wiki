@@ -1,0 +1,2 @@
+- Add serilog
+- CorrelationId between messages
