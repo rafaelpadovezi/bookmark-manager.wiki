@@ -1,4 +1,3 @@
 - Add serilog
-- CorrelationId between messages
 - dotnet format
 - dlq
